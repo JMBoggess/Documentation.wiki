@@ -1,0 +1,4 @@
+This site is intended as a personal reference library. This will serve as a collection point for knowledge I acquire on various topics.
+
+# Python
+- [Numpy](Python-Numpy)
