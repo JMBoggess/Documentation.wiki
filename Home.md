@@ -12,3 +12,7 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Consumer Price Index](US-BLS-CPI)
 - US Energy Information Administration (EIA)
   - [Gasoline Prices](US-EIA-Gas)
+
+# Power BI
+- Power BI Desktop
+  - [Last Refresh](Power-BI-Desktop-Last-Refresh)
