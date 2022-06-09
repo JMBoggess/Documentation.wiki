@@ -3,6 +3,8 @@ This site is intended as a personal reference library. This will serve as a coll
 # Python
 - [Numpy](Python-Numpy)
 - [TensorFlow](Python-TensorFlow)
+- Conda
+  - [Common Commands](Python-Conda-Common-Commands)
 
 # Public Data
 - US Census
