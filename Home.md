@@ -10,3 +10,5 @@ This site is intended as a personal reference library. This will serve as a coll
   - [American Community Survey 5-year Estimates](US-Census-ACS)
 - US Bureau of Labor Statistics (BLS)
   - [Consumer Price Index](US-BLS-CPI)
+- US Energy Information Administration (EIA)
+  - [Gasoline Prices](US-EIA-Gas)
