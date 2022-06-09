@@ -31,3 +31,4 @@ This site is intended as a personal reference library. This will serve as a coll
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
+- [Registry Auto Login](Registry-Auto-Login)
