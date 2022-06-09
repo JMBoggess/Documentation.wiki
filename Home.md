@@ -21,7 +21,6 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
   - [Aggregates](Power-BI-Report-Builder-Aggregates)
   - [Calculations](Power-BI-Report-Builder-Calculations)
-  - [Parameters](Power-BI-Report-Builder-Parameters)
   - [Ragged Hierarchy](Power-BI-Report-Builder-Ragged-Hierarchy)
   - [Render Formats](Power-BI-Report-Builder-Render-Formats)
   - [Time Zones](Power-BI-Report-Builder-Time-Zones)
