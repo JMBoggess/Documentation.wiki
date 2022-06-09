@@ -1,7 +1,5 @@
 <sub>[Home](./)</sub>
 
-<sub>[Home](./)</sub>
-
 # Current DateTime in EST
 
 ## Issue
