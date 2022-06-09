@@ -17,3 +17,5 @@ This site is intended as a personal reference library. This will serve as a coll
 - Power BI Desktop
   - [Last Refresh](Power-BI-Desktop-Last-Refresh)
   - [Measure vs Variable](Power-BI-Desktop-Measure-vs-Variable)
+- Power BI Report Builder
+  - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
