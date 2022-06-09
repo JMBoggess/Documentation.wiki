@@ -18,9 +18,10 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Last Refresh](Power-BI-Desktop-Last-Refresh)
   - [Measure vs Variable](Power-BI-Desktop-Measure-vs-Variable)
 - Power BI Report Builder
-  - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
   - [Aggregates](Power-BI-Report-Builder-Aggregates)
   - [Calculations](Power-BI-Report-Builder-Calculations)
+  - [Color Pallet](Power-BI-Report-Builder-Color-Pallet)
+  - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
   - [Ragged Hierarchy](Power-BI-Report-Builder-Ragged-Hierarchy)
   - [Render Formats](Power-BI-Report-Builder-Render-Formats)
   - [Time Zones](Power-BI-Report-Builder-Time-Zones)
