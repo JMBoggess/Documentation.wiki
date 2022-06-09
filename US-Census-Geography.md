@@ -28,3 +28,9 @@ https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-94.224470&y
 **Area in square miles**
 
 `geography.STArea() * 0.000000386102`
+
+**Envenlope Center**
+
+Use to find a center point 
+
+[EnvelopeCenter](https://docs.microsoft.com/en-us/sql/t-sql/spatial-geography/envelopecenter-geography-data-type?view=sql-server-ver15)
