@@ -5,6 +5,7 @@ This site is intended as a personal reference library. This will serve as a coll
 - [TensorFlow](Python-TensorFlow)
 - Conda
   - [Common Commands](Python-Conda-Common-Commands)
+- [Packages](Python-Packages)
 
 # Public Data
 - US Census
