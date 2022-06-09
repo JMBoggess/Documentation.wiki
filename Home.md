@@ -16,3 +16,4 @@ This site is intended as a personal reference library. This will serve as a coll
 # Power BI
 - Power BI Desktop
   - [Last Refresh](Power-BI-Desktop-Last-Refresh)
+  - [Measure vs Variable](Power-BI-Desktop-Measure-vs-Variable)
