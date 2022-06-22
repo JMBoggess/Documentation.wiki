@@ -13,7 +13,8 @@ This page will contain general information about Machine Learning.
 -  **Feature Engineering** process of developing the features (variables) to train a model
   - **Feature Selection** selecting the most useful features (relevant)
   - **Feature Extraction** Combining existing features to produce more useful ones (dimensionality reduction can help)
-
+- **Hyperparameter** is a parameter of the learning algorithm and not the model
+  - It is set prior to training and is constant during training
 
 Potential applications:
 - Monitoring data for abnormalities - anomaly detection algorithm
