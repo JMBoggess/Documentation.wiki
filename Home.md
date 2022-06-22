@@ -29,10 +29,11 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Ragged Hierarchy](Power-BI-Report-Builder-Ragged-Hierarchy)
   - [Render Formats](Power-BI-Report-Builder-Render-Formats)
   - [Time Zones](Power-BI-Report-Builder-Time-Zones)
-  
+
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
 - Registery
   - [Auto Login](Registry-Auto-Login)
   - [Legal Notice](Registry-Legal-Notice)
+- [Machine Learning - General](Machine-Learning)
