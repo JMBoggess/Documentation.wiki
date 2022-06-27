@@ -30,6 +30,11 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Render Formats](Power-BI-Report-Builder-Render-Formats)
   - [Time Zones](Power-BI-Report-Builder-Time-Zones)
 
+# C#
+- Windows Forms
+  - [Icon Display Issue](CSharp-Icon-Display-Issue)
+
+
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
