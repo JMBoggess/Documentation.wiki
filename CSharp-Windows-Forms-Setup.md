@@ -4,7 +4,16 @@
 Common steps taken when setting up a Windows Forms app.
 
 ## Child Icon Display Issue
+When using mdi containers, showing a child form will cause undesired shifting in menu items due to icon display of the child form. Setting the icon display property to no/none, does not, however, correct this. Instead, capture the ItemAdded event of the parent mdi form and add the following code:
 
+```C#
+// Menu - Item Added (handles Icon displayed when child form is loaded)
+private void msMain_ItemAdded(object sender, ToolStripItemEventArgs e)
+{
+    if (e.Item.Text.Equals(""))
+        e.Item.Image = null;
+}
+```
 
 ## Load Single Instance of Child Form
 Calling the `show` function of a form will instantiate a new instance of the form. Often you want to allow a user to select menu items to switch or load forms. When the user clicks on a menu item, code must first determine if an instance of the form already exists. If it does, this instance should be made active, otherwise, the form should be instantiated.
