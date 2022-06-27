@@ -22,7 +22,7 @@ Calling the `show` function of a form will instantiate a new instance of the for
 /// <summary>
 /// Searches for an existing instance of the desired form, if found it is displayed
 /// <summary>
-/// <param name="strForm>Name of form to search for</param>
+/// <param name="strForm">Name of form to search for</param>
 /// <returns>Boolean indicating if the form already exists</returns>
 private bool Load_Form(string strForm)
 {
