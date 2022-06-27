@@ -31,8 +31,9 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Time Zones](Power-BI-Report-Builder-Time-Zones)
 
 # C#
-- Windows Forms
-  - [Icon Display Issue](CSharp-Icon-Display-Issue)
+- [Windows Forms Setup](CSharp-Windows-Forms-Setup)
+  - Icon display issue
+  - Load single instance of a form
 
 
 # Various Topics
