@@ -4,7 +4,7 @@
 Common steps taken when setting up a Windows Forms app.
 
 ## Child Icon Display Issue
-When using mdi containers, showing a child form will cause undesired shifting in menu items due to icon display of the child form. Setting the icon display property to no/none, does not, however, correct this. Instead, capture the ItemAdded event of the parent mdi form and add the following code:
+When using mdi containers, showing a child form will cause undesired shifting in menu items due to icon display of the child form. Setting the icon display property to no/none, does not, however, correct this. Instead, capture the ItemAdded event of the menu on the parent form and add the following code:
 
 ```C#
 // Menu - Item Added (handles Icon displayed when child form is loaded)
