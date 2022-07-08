@@ -34,12 +34,14 @@ This site is intended as a personal reference library. This will serve as a coll
 - [Windows Forms Setup](CSharp-Windows-Forms-Setup)
   - Icon display issue
   - Load single instance of a form
-
+- Console App Net6.0
+  - [Packages and References](CSharp-Packages)
+  - [Language Folders - SatelliteResourceLanguages](CSharp-SatelliteResourceLanguages)
 
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
-- Registery
+- Registry
   - [Auto Login](Registry-Auto-Login)
   - [Legal Notice](Registry-Legal-Notice)
 - [Machine Learning - General](Machine-Learning)
