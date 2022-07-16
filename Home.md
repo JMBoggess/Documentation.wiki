@@ -38,6 +38,9 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Packages and References](CSharp-Packages)
   - [Language Folders - SatelliteResourceLanguages](CSharp-SatelliteResourceLanguages)
 
+# [Linear Algebra](Linear-Algebra)
+- [Vectors](Linear-Algebra-Vectors)
+
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
