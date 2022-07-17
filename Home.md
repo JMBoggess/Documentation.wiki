@@ -41,10 +41,12 @@ This site is intended as a personal reference library. This will serve as a coll
 # [Linear Algebra](Linear-Algebra)
 - [Vectors](Linear-Algebra-Vectors)
 
+# [Machine Learning](Machine-Learning)
+- [Gradient Descent](Machine-Learning-Gradient-Descent)
+
 # Various Topics
 - [Agile](Agile)
 - [Leadership](Leadership)
 - Registry
   - [Auto Login](Registry-Auto-Login)
   - [Legal Notice](Registry-Legal-Notice)
-- [Machine Learning - General](Machine-Learning)
