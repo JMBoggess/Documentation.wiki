@@ -18,6 +18,9 @@ Common mathematic operations:
 - Multiplying a vector by a scalar (single-value number)
   - As expected, multiply all components of the vector by the scalar
   - a * 3 = [6, 12] (2 * 3 and 4 * 3)
+- Subtraction: a - b = a + -1b
+  - Vector b multiplied by the scalar -1
+  - Order determines the direction, in other words a - b is not the same as b - a, the magnitude is the same but the direction will be opposite
 
 
 
