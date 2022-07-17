@@ -17,3 +17,5 @@
       - Learning Schedule - the function that determines the learning rate at each iteration
     - Training instances must be independent and identically distributed - i.e. select instances randomly or shuffle the training set before each epoch (round of training on the training set)
   - Mini-batch Gradient Descent
+    - Gradients computed at each step on a smaller random set of instances
+    - Similar to Stochastic, one must control the learning rate decreasing it over time to allow it to reach the minimum
