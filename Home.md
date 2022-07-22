@@ -1,5 +1,49 @@
 This site is intended as a personal reference library. This will serve as a collection point for knowledge I acquire on various topics.
 
+# Table of Contents
+| Header | Notes |
+| --- | --- |
+| [Azure](#azure) | Microsoft Azure (databricks) |
+| [C#](#c) | C#, .Net programming |
+| [Linear Algebra](#linear-algebra) | Vectors and matricies |
+| [Machine Learning](#machine-learning) | |
+| [Power BI](#power-bi) | Visualizations, paginated reports, DAX |
+| [Python](#python) | Python programming |
+| [Public Data](#public-data) | US gov data |
+| [Various Topics](#various-topics) | Misc topics |
+
+# Azure
+- SQL
+  - [Create Schema (database)](#Azure-SQL-Create-Schema)
+  - Create Tables
+
+# C#
+- [Windows Forms Setup](CSharp-Windows-Forms-Setup)
+  - Icon display issue
+  - Load single instance of a form
+- Console App Net6.0
+  - [Packages and References](CSharp-Packages)
+  - [Language Folders - SatelliteResourceLanguages](CSharp-SatelliteResourceLanguages)
+
+# [Linear Algebra](Linear-Algebra)
+- [Vectors](Linear-Algebra-Vectors)
+
+# [Machine Learning](Machine-Learning)
+- [Gradient Descent](Machine-Learning-Gradient-Descent)
+
+# Power BI
+- Power BI Desktop
+  - [Last Refresh](Power-BI-Desktop-Last-Refresh)
+  - [Measure vs Variable](Power-BI-Desktop-Measure-vs-Variable)
+- Power BI Report Builder
+  - [Aggregates](Power-BI-Report-Builder-Aggregates)
+  - [Calculations](Power-BI-Report-Builder-Calculations)
+  - [Color Pallet](Power-BI-Report-Builder-Color-Pallet)
+  - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
+  - [Ragged Hierarchy](Power-BI-Report-Builder-Ragged-Hierarchy)
+  - [Render Formats](Power-BI-Report-Builder-Render-Formats)
+  - [Time Zones](Power-BI-Report-Builder-Time-Zones)
+
 # Python
 - [Numpy](Python-Numpy)
 - [TensorFlow](Python-TensorFlow)
@@ -16,33 +60,6 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Consumer Price Index](US-BLS-CPI)
 - US Energy Information Administration (EIA)
   - [Gasoline Prices](US-EIA-Gas)
-
-# Power BI
-- Power BI Desktop
-  - [Last Refresh](Power-BI-Desktop-Last-Refresh)
-  - [Measure vs Variable](Power-BI-Desktop-Measure-vs-Variable)
-- Power BI Report Builder
-  - [Aggregates](Power-BI-Report-Builder-Aggregates)
-  - [Calculations](Power-BI-Report-Builder-Calculations)
-  - [Color Pallet](Power-BI-Report-Builder-Color-Pallet)
-  - [Hierarchy Indentation](Power-BI-Report-Builder-Hierarcy-Indentation)
-  - [Ragged Hierarchy](Power-BI-Report-Builder-Ragged-Hierarchy)
-  - [Render Formats](Power-BI-Report-Builder-Render-Formats)
-  - [Time Zones](Power-BI-Report-Builder-Time-Zones)
-
-# C#
-- [Windows Forms Setup](CSharp-Windows-Forms-Setup)
-  - Icon display issue
-  - Load single instance of a form
-- Console App Net6.0
-  - [Packages and References](CSharp-Packages)
-  - [Language Folders - SatelliteResourceLanguages](CSharp-SatelliteResourceLanguages)
-
-# [Linear Algebra](Linear-Algebra)
-- [Vectors](Linear-Algebra-Vectors)
-
-# [Machine Learning](Machine-Learning)
-- [Gradient Descent](Machine-Learning-Gradient-Descent)
 
 # Various Topics
 - [Agile](Agile)
