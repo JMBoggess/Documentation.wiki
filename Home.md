@@ -17,6 +17,7 @@ This site is intended as a personal reference library. This will serve as a coll
   - [Create Schema (database)](Azure-SQL-Create-Schema)
   - Create Tables
   - [Functions](Azure-SQL-Functions)
+  - [Time Calendars](Azure-SQL-Time-Calendars)
 
 # C#
 - [Windows Forms Setup](CSharp-Windows-Forms-Setup)
