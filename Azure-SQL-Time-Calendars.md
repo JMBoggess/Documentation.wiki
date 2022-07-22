@@ -114,3 +114,66 @@ Example Output
 | 1153 | 265 | 2022-01-30 | 2022-02-05 | 202205 | 2022 | 5 |
 | 1154 | 266 | 2022-02-06 | 2022-02-12 | 202206 | 2022 | 6 |
 
+# Time Week Walmart
+This code produces a table for working with a business calendar whose year begins in February (Walmart). The calendar is characterized by:
+- Week 1 always includes Feb 1
+  - 53rd weeks are determined by this rule
+- Week begins on Saturday and ends on Friday
+
+| PK | Column | Type | Notes |
+| --- | --- | --- | --- |
+| PK | TWID | int | Time Week ID - universal ID for working with times |
+| | TMID | int | Foreign Key to Time_Month (Time Month ID) |
+| | Week_Start | date | Beginning of week date (Sunday) |
+| | Week_End | date | End of week date (Saturday) |
+| | YearWeek | int | 6-digit year-week (format YYYYWW) |
+| | Year | int | Year in Walmart calendar |
+| | Week | int | HBI Week number |
+
+```sql
+with range_start as (
+  -- Week Start rows
+  select row_number() over(order by Week_Start) as TWID, explode(sequence(date'2000-01-01', date'2049-12-18', interval 1 week)) as Week_Start 
+), range_end as (
+  -- Week End rows
+  select row_number() over(order by Week_End) as TWID, explode(sequence(date'2000-01-07', date'2049-12-24', interval 1 week)) as Week_End 
+), twid_range as (
+  -- Time Week range (start and end joined)
+  select a.TWID, Week_Start, Week_End 
+  from range_start as a join range_end as b on a.TWID=b.TWID 
+), feb_first as (
+  -- Feb First date for appropriate year
+  select TWID, Week_Start, Week_End, 
+    case when Week_End < make_date(year(Week_End), 2, 1) then make_date(year(Week_End) - 1, 2, 1) else make_date(year(Week_End), 2, 1) end Feb_First
+  from twid_range
+), first_friday as (
+  -- First Friday of the Walmart year
+  select TWID, Week_Start, Week_End, 
+    DateAdd(day, 6 - case when dayofweek(Feb_First) = 7 then 0 else dayofweek(Feb_First) end, Feb_First) :: date as First_Friday 
+  from feb_first
+), year_week as (
+  -- HBI Year and Week numbers
+  select TWID, Week_Start, Week_End, year(First_Friday) as Year, datediff(week, First_Friday, Week_End) + 1 as Week 
+  from first_friday
+), month_id as (
+  -- Lookup table for months
+  select Week, month_id 
+  from (values (1,1),(2,1),(3,1),(4,1),(5,2),(6,2),(7,2),(8,2),(9,2),(10,3),(11,3),(12,3),(13,3),
+    (14,4),(15,4),(16,4),(17,4),(18,5),(19,5),(20,5),(21,5),(22,5),(23,6),(24,6),(25,6),(26,6),
+    (27,7),(28,7),(29,7),(30,7),(31,8),(32,8),(33,8),(34,8),(35,8),(36,9),(37,9),(38,9),(39,9),
+    (40,10),(41,10),(42,10),(43,10),(44,11),(45,11),(46,11),(47,11),(48,11),(49,12),(50,12),(51,12),(52,12),(53,12)) as x(Week, month_id)
+)
+select TWID, case when Year = 1999 then 1 else (Year - 2000) * 12 + month_id + 1 end as TMID, 
+  Week_Start, Week_End, (Year * 100) + year_week.Week as YearWeek, Year, year_week.Week 
+from year_week join month_id on year_week.Week=month_id.Week;
+```
+
+Example Output
+| TWID | TMID | Week_Start | Week_End | YearWeek | Year | Week |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 2000-01-01 | 2000-01-07 | 199949 | 1999 | 49 |
+| 2 | 1 | 2000-01-08 | 2000-01-14 | 199950 | 1999 | 50 |
+| ... | | | | | | |
+| 1153 | 266 | 2022-01-29 | 2022-02-04 | 202201 | 2022 | 1 |
+| 1154 | 266 | 2022-02-05 | 2022-02-11 | 202202 | 2022 | 2 |
+
