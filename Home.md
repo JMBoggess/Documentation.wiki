@@ -14,7 +14,7 @@ This site is intended as a personal reference library. This will serve as a coll
 
 # Azure
 - SQL
-  - [Create Schema (database)](#Azure-SQL-Create-Schema)
+  - [Create Schema (database)](Azure-SQL-Create-Schema)
   - Create Tables
 
 # C#
