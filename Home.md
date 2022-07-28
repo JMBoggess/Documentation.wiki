@@ -13,7 +13,7 @@ This site is intended as a personal reference library. This will serve as a coll
 | [Various Topics](#various-topics) | Misc topics |
 
 # Azure
-- SQL
+- [SQL](Azure-SQL)
   - [Create Schema (database)](Azure-SQL-Create-Schema)
   - Create Tables
   - [Functions](Azure-SQL-Functions)
