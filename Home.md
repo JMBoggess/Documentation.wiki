@@ -52,6 +52,8 @@ This site is intended as a personal reference library. This will serve as a coll
 - Conda
   - [Common Commands](Python-Conda-Common-Commands)
   - [Creating Environments](Python-Conda-Creating-Environments)
+- Matplotlib
+  - [Sorting to plot](Python-Matplotlib-Sorting-to-plot)
 - [Packages](Python-Packages)
 
 # Public Data
